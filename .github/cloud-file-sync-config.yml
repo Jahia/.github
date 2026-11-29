@@ -22,7 +22,6 @@ patterns:
         to: .github/ISSUE_TEMPLATE
       - .github/workflows/delivery-issue-chores.yml
       - .github/workflows/delivery-pr-chores.yml
-      - .github/workflows/delivery-ai-agent.yml
     repositories:
       # An updated version of this list can be obtained by running this 
       # workflow: https://github.com/Jahia/.github/actions/workflows/cloud-list-product-repos.yml

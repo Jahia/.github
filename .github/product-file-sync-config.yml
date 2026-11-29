@@ -17,6 +17,7 @@ patterns:
   # require the user to have "workflow" scope on the token
   # https://github.com/octokit/rest.js/issues/368
   - files:
+      - .github/workflows/delivery-ai-agent.yml
       - .github/release.yml
       - from: .github/ISSUE_TEMPLATE
         to: .github/ISSUE_TEMPLATE
@@ -26,7 +27,6 @@ patterns:
         to: .github/ISSUE_TEMPLATE
       - .github/workflows/delivery-issue-chores.yml
       - .github/workflows/delivery-pr-chores.yml
-      - .github/workflows/delivery-ai-agent.yml
       - .github/workflows/docs-academy-update.yml
       - .github/workflows/docs-academy-publish.yml
       - .github/workflows/chachalog-comment-pr.yml
