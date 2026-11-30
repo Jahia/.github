@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: fgerthoffert/files-sync-action@v3.8.3
+      - uses: fgerthoffert/files-sync-action@3d401468398550da497e1b55956de47404362cc9 # v4.0.0
         with:
           github_token: ${{ secrets.GH_ISSUES_PRS_CHORES }}
           config_file: .github/product-file-sync-config.yml
@@ -22,7 +22,7 @@ jobs:
 
       # After having sync'd product "supported" repositories, also
       # sync files for a set of other repos.
-      - uses: fgerthoffert/files-sync-action@v3.8.3
+      - uses: fgerthoffert/files-sync-action@3d401468398550da497e1b55956de47404362cc9 # v4.0.0
         with:
           github_token: ${{ secrets.GH_ISSUES_PRS_CHORES }}
           config_file: .github/other-repos-file-sync-config.yml
