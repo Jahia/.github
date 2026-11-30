@@ -40,6 +40,7 @@ patterns:
       # workflow: https://github.com/Jahia/.github/actions/workflows/delivery-list-product-repos.yml
       # Never synced — these carry the topic but must stay out of the active list:
       # - Jahia/.github@main # the current repository
+      # - Jahia/advanced-visibility@main # merged into the visibility module in 2026
       # - Jahia/jahia@main # public mirror of jahia-private
       # - Jahia/jahia-pack@main # public mirror of jahia-pack-private
       # - Jahia/pm@main # the repo used by PM for their internal issues
@@ -179,11 +180,7 @@ patterns:
       - Jahia/preview-env@main
       - Jahia/profile@main
       - Jahia/provisioning-tutorials@main
-      - Jahia/qa-mf-common-utils@main
-      - Jahia/qa-mf-referrer-site@main
       - Jahia/qa-mf-selenium@main
-      - Jahia/qa-mf-unomi-api@main
-      - Jahia/qa-mf-unomi-tracker-site@main
       - Jahia/QA-Modules@main
       - Jahia/remotepublish@main
       - Jahia/request-safety-patch@main
@@ -226,3 +223,7 @@ patterns:
       # Removed on failure:
       # - Jahia/forms-core-tests@main # archived 2026-10-15, removed from the list 2026-10-23
       # - Jahia/forms-elasticsearch-storage-tests@main # archived 2026-10-15, removed from the list 2026-10-23
+      # - Jahia/qa-mf-common-utils@main # archived, removed from the list 2026-11-30
+      # - Jahia/qa-mf-referrer-site@main # archived, removed from the list 2026-11-30
+      # - Jahia/qa-mf-unomi-api@main # archived, removed from the list 2026-11-30
+      # - Jahia/qa-mf-unomi-tracker-site@main # archived, removed from the list 2026-11-30
