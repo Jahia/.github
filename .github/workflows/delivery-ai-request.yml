@@ -2,16 +2,14 @@
 # This file is managed globally at https://github.com/Jahia/.github
 name: Delivery - AI Request
 
-# The three on-demand AI triggers: an @jahia-ai mention, an AI review request, the 🤖 TL;DR label.
-# Everything else lives in the reusable workflow: its route job maps the event to a trigger and
-# drops any event that is none of the three, so a plain comment or label costs one skipped job.
+# The two on-demand AI triggers: an @jahia-ai mention, an AI review request. Everything else
+# lives in the reusable workflow: its gate job maps the event to a trigger and drops any
+# event that is neither, so a plain comment costs one skipped job.
 on:
   issue_comment:
     types: [created]
-  issues:
-    types: [labeled]
   pull_request:
-    types: [labeled, review_requested]
+    types: [review_requested]
 
 jobs:
   WF:
