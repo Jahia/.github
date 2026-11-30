@@ -25,6 +25,7 @@ patterns:
       - from: .github/ISSUE_TEMPLATE/custom_product
         to: .github/ISSUE_TEMPLATE
       - .github/workflows/delivery-ai-agent.yml
+      - .github/workflows/delivery-ai-request.yml
       - .github/workflows/delivery-issue-chores.yml
       - .github/workflows/delivery-pr-chores.yml
       - .github/workflows/docs-academy-update.yml
