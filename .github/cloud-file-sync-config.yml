@@ -32,7 +32,6 @@ patterns:
       # - Jahia/pm => The repo used by PM for their internal issues
       - Jahia/paas-monitoring@main
       - Jahia/cloud-core-ansible@main
-      - Jahia/cloud-core-ara@main
       - Jahia/cloud-core-infrastructure@main
       - Jahia/cloud-core-monitoring@main
       - Jahia/cloud-core-routing@main
